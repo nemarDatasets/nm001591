@@ -1,0 +1,20 @@
+{
+  "TaskName": "imagined handwriting: r",
+  "SamplingFrequency": 256,
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "RecordingDuration": 288.42578125,
+  "RecordingType": "continuous",
+  "Manufacturer": "EMOTIV",
+  "ManufacturersModelName": "FLEX 2.0",
+  "EEGPlacementScheme": "10-20",
+  "TaskDescription": "Full-duration condition-assigned recording including preparation and rest; actual imagery onset is not established by the filename or nominal protocol."
+}

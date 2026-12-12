@@ -1,0 +1,14 @@
+{
+  "onset": {
+    "Description": "Seconds from first retained EEG sample."
+  },
+  "duration": {
+    "Description": "Duration in seconds; isolated raw markers have duration zero."
+  },
+  "trial_type": {
+    "Description": "Source marker column name, or device_interpolated for samples flagged by EEG.Interpolated. Marker code meanings are not documented upstream."
+  },
+  "value": {
+    "Description": "Unmodified numeric source marker code, or 1 for device interpolation."
+  }
+}
