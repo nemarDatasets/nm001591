@@ -1,0 +1,110 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Soni, Raghav": {
+      "orcid": "0009-0000-4199-9592",
+      "affiliations": [
+        {
+          "name": "University of Florida",
+          "identifier": "https://ror.org/02y3ad647",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Sen, Ovishake": {
+      "orcid": "0000-0001-7727-9503",
+      "affiliations": [
+        {
+          "name": "University of Florida",
+          "identifier": "https://ror.org/02y3ad647",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Chatterjee, Baibhab": {
+      "orcid": "0000-0002-2688-281X",
+      "affiliations": [
+        {
+          "name": "University of Florida",
+          "identifier": "https://ror.org/02y3ad647",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/WODCWA",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-025-24972-y",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001591",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001591",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG Dataset for Imagined Handwriting of the English Alphabet",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "3.60 GB (407 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Scalp EEG recordings from 15 participants performing imagined handwriting of the English alphabet, plus a non-writing 'do nothing' condition. The dataset contains 405 recordings (about 32.7 hours) of 32 EEG channels sampled at 256 Hz. It is converted to BIDS/BrainVision format from the Harvard Dataverse release without filtering, re-referencing, resampling or segmentation. It supports research on EEG-based brain-computer interfaces and handwriting decoding.",
+  "methods_description": "32-channel scalp EEG was recorded at 256 Hz in microvolts while participants imagined handwriting each letter of the English alphabet or did nothing. Each recording includes preparation, baseline and rest periods. Source CSV files were converted to BrainVision binary_float32 with no filtering, re-referencing, resampling or segmentation. Device-interpolated spans were flagged as events, and the exports were checked for finiteness and read back for verification.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "imagined handwriting"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "English alphabet"
+    },
+    {
+      "term": "Handwriting",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006236"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020522"
+    }
+  ],
+  "source_hash": "5560958ffc27b2a765f984a549e75b785034caed787ddec41a85bf86ba3a4ad0"
+}
