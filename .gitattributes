@@ -1,10 +1,11 @@
 * annex.largefiles=(largerthan=10mb)
 *.eeg annex.largefiles=anything
+*.html annex.largefiles=anything
 *.json annex.largefiles=nothing
 *.tsv annex.largefiles=nothing
 *.vhdr annex.largefiles=nothing
 *.vmrk annex.largefiles=nothing
-README* annex.largefiles=nothing
 CHANGES annex.largefiles=nothing
 LICENSE annex.largefiles=nothing
-*.html annex.largefiles=anything
+README* annex.largefiles=nothing
+derivatives/neuralreport/** annex.largefiles=nothing

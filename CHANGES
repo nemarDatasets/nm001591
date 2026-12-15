@@ -1,8 +1,2 @@
-1.0.2 2026-12-15
-  - Updated Authors to all 4 ordered DataCite creators (10.7910/DVN/WODCWA).
-
-1.0.1 2026-12-15
-  - Bumped version and updated CHANGES date to 2026-12-15.
-
-1.0.0 2026-12-12
-  - Convert Harvard Dataverse WODCWA version 1.0: all 405 recordings, 15 participants, 32 EEG channels, BrainVision binary_float32.
+1.0.0 2026-12-15
+  - Initial BIDS conversion from Harvard Dataverse 10.7910/DVN/WODCWA v1.0 (405 recordings, 15 participants, 32 ch, 256 Hz).
