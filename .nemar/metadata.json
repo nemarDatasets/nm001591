@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Dataset for Imagined Handwriting of the English Alphabet",
-  "description": "Scalp EEG recordings from 15 participants performing imagined handwriting of the 26 English alphabet letters, plus a do-nothing control condition. The dataset contains 405 recordings of 32 EEG channels sampled at 256 Hz, totaling about 32.7 hours. It is converted from a Harvard Dataverse release to BrainVision format without filtering, re-referencing, resampling, or segmentation, and supports brain-computer interface and handwriting decoding research.",
-  "methods_description": "32-channel scalp EEG was recorded at 256 Hz (in microvolts) while participants imagined writing individual letters. Recordings include preparation, baseline, and rest periods. Source CSV files were converted to BrainVision binary_float32 with no signal processing. Device-interpolated spans and nonzero raw marker fields were preserved as events. Export was verified by reading back all recordings.",
+  "description": "Scalp EEG recordings from 15 participants performing imagined handwriting of the English alphabet, plus a do-nothing non-writing condition. The dataset has 405 recordings of 32 EEG channels sampled at 256 Hz, totaling about 32.7 hours. It was converted from the Harvard Dataverse release to BrainVision binary_float32 format without filtering, re-referencing, resampling or segmentation. It supports research on brain-computer interfaces and handwriting decoding from EEG.",
+  "methods_description": "32-channel scalp EEG was recorded at 256 Hz in microvolts while participants imagined writing individual letters of the English alphabet, with a do-nothing control condition. Each recording includes preparation, baseline and rest periods. Recordings were converted from the source CSV files to BrainVision format. Device-interpolated spans and nonzero raw marker fields were preserved as events, and no filtering or segmentation was applied.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -49,7 +49,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "English alphabet"
+      "term": "alphabet letters"
     },
     {
       "term": "Electroencephalography",
@@ -101,5 +101,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "5a793e3efbc5dd6b57c3e825aa1f319885afb4c20c446d89ebff797bd02e7947"
+  "source_hash": "c753d6e69aa8d94942a0c0ce4768d4d065efc9d60bc2999ff5149bf52c8d3459"
 }
