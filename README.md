@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001591-blue)](https://doi.org/10.82901/nemar.nm001591)
+
 # EEG Dataset for Imagined Handwriting of the English Alphabet
 
 Full-duration scalp EEG recordings during imagined handwriting, converted from Harvard Dataverse release 1.0 to BrainVision binary_float32.
