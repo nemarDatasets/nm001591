@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Dataset for Imagined Handwriting of the English Alphabet",
-  "description": "Scalp EEG recordings from 15 participants performing imagined handwriting of the English alphabet letters, plus a do-nothing control condition. The dataset comprises 405 recordings (about 32.7 hours) of 32 EEG channels sampled at 256 Hz, converted from the Harvard Dataverse release to BIDS with BrainVision format. It supports research on brain-computer interfaces and decoding of imagined handwriting from EEG.",
-  "methods_description": "32-channel scalp EEG was recorded at 256 Hz in microvolts while participants imagined handwriting individual letters or did nothing. Conversion to BrainVision binary_float32 applied no filtering, re-referencing, resampling, or segmentation. Device-interpolated spans and nonzero source marker fields were preserved as events.",
+  "description": "Scalp EEG recordings from 15 participants performing imagined handwriting of the English alphabet letters, plus a do-nothing control condition. The dataset contains 405 recordings (about 32.7 hours) of 32 EEG channels sampled at 256 Hz, converted from the Harvard Dataverse release to BrainVision format without filtering, re-referencing, or segmentation. It supports development of brain-computer interfaces and handwriting decoding from EEG.",
+  "methods_description": "32-channel EEG was recorded at 256 Hz in microvolts while participants imagined writing individual letters or performed a do-nothing condition. Recordings were converted from source CSV to BrainVision binary_float32 with no filtering, resampling, or segmentation. Device-interpolated spans and nonzero source marker fields were preserved as events, and the exported data were verified by read-back.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -56,21 +56,13 @@
       "term": "imagined handwriting"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "Handwriting",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006236"
+      "term": "brain-computer interface"
     },
     {
       "term": "motor imagery"
     },
     {
-      "term": "alphabet letters"
+      "term": "handwriting recognition"
     }
   ],
   "related_identifiers": [
@@ -82,7 +74,7 @@
     {
       "identifier": "10.1038/s41598-025-24972-y",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001591",
@@ -110,7 +102,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "60ee9fe10a59553402896b8a42df96402dff23d5bda38309292008be26f27cc0"
+  "source_hash": "441a1f42cca41c704b3660e354f8de4aa20f0df482114ca17e62e4f0b68b0a57"
 }
